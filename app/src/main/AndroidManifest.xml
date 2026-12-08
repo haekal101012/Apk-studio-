@@ -7,7 +7,7 @@
         android:allowBackup="true"
         android:label="APK Studio Pro"
         android:supportsRtl="true"
-        android:theme="@style/Theme.ApkStudioPro.Starting">
+        android:theme="@style/Theme.ApkStudioPro">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
